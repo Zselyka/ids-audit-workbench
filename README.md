@@ -1,5 +1,11 @@
 # `ids-audit-workbench` — SecML Auditing, Calibration & Counterfactual Toolkit
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/ids-audit-workbench/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/ids-audit-workbench/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/ids-audit-workbench?style=flat-square&color=1F4E79)](https://github.com/Zselyka/ids-audit-workbench/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20NumPy-3776AB?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/deep-learning-ids-reproducibility-and-blind-spots/)
+
+> **Companion Technical Case Study**: [Deep Learning IDS Reproducibility & Blind Spots Writeup](https://khgan.com/writing/deep-learning-ids-reproducibility-and-blind-spots/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 A lightweight, pure-NumPy Python package distilling four defensive engineering safeguards extracted from our Deep Learning Intrusion Detection (SecML) audit—covering **SecurityBERT** & **CHCG** minority-class blind spots, the **NSL-KDD CNN-LSTM** 3-bug notebook repair, **`0.999` overconfident false-alarm calibration**, and **13-feature RFE counterfactual probing**.
 
 ## Motivation (Grounded in Empirical SecML Findings)
