@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ids-audit-workbench"
+version = "0.1.0"
+description = "SecML auditing, pipeline linting, post-hoc temperature calibration, and 13-feature NSL-KDD counterfactual testing workbench for deep-learning intrusion detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gan Kai Hong" }]
+keywords = [
+    "intrusion-detection",
+    "secml",
+    "calibration",
+    "counterfactual",
+    "nsl-kdd",
+    "ml-auditing",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ids_audit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
